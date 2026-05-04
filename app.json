@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "app-android3",
+    "slug": "app-android3",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "backgroundColor": "#0f172a",
+    "android": {
+      "package": "com.github.appandroid3",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#0f172a"
+      }
+    },
+    "plugins": [
+      "./plugins/withCopyWww"
+    ],
+    "extra": {}
+  }
+}
